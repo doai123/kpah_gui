@@ -1,0 +1,17 @@
+package defpackage;
+
+import java.io.IOException;
+
+/* loaded from: KPAH_225.jar:tu.class */
+final class tu implements gj {
+    private im a;
+
+    tu(im imVar) {
+        this.a = imVar;
+    }
+
+    @Override // defpackage.gj
+    public final void a() throws IOException {
+        im.f(this.a);
+    }
+}

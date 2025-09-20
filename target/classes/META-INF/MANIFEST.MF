@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+MIDlet-1: Khi Phach Anh Hung,/icon.png,game.GameMidlet
+MIDlet-Vendor: TeaM
+MicroEdition-Configuration: CLDC-1.0
+MIDlet-Name: Khi Phach
+MIDlet-Version: 1.5.9
+MicroEdition-Profile: MIDP-2.0
+
